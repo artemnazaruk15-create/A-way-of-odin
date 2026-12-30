@@ -1,0 +1,4 @@
+item.wayofodin.wooden_spear.name=Wooden Spear
+item.wayofodin.charred_spear.name=Fire-Hardened Spear
+entity.wayofodin.spear.name=Spear
+death.attack.wayofodin_spear=%1$s was speared by %2$s

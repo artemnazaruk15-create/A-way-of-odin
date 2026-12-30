@@ -1,0 +1,147 @@
+{
+ "credit": "Made with Blockbench",
+ "texture_size": [
+  32,
+  32
+ ],
+ "textures": {
+  "0": "wayofodin:items/charred_spear_model",
+  "particle": "wayofodin:items/charred_spear_model"
+ },
+ "elements": [
+  {
+   "from": [
+    8,
+    0,
+    7
+   ],
+   "to": [
+    8,
+    32,
+    9
+   ],
+   "rotation": {
+    "angle": 45,
+    "axis": "y",
+    "origin": [
+     8,
+     17,
+     8
+    ]
+   },
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      1,
+      16
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      1,
+      0,
+      2,
+      16
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "from": [
+    8,
+    0,
+    7
+   ],
+   "to": [
+    8,
+    32,
+    9
+   ],
+   "rotation": {
+    "angle": -45,
+    "axis": "y",
+    "origin": [
+     8,
+     17,
+     8
+    ]
+   },
+   "faces": {
+    "east": {
+     "uv": [
+      2,
+      0,
+      3,
+      16
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      3,
+      0,
+      4,
+      16
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ],
+ "display": {
+  "thirdperson_righthand": {
+   "translation": [
+    0,
+    -7.5,
+    0
+   ]
+  },
+  "thirdperson_lefthand": {
+   "translation": [
+    0,
+    -7,
+    0
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    -68,
+    0,
+    26
+   ],
+   "translation": [
+    6.5,
+    -4,
+    -4.5
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    -74,
+    1,
+    16
+   ],
+   "translation": [
+    6.25,
+    -6,
+    0
+   ]
+  },
+  "ground": {
+   "rotation": [
+    -57.47,
+    4.28,
+    -79.65
+   ],
+   "translation": [
+    -7.5,
+    0,
+    2.5
+   ]
+  }
+ }
+}

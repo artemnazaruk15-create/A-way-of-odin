@@ -1,0 +1,4 @@
+item.wayofodin.wooden_spear.name=Деревянное копьё
+item.wayofodin.charred_spear.name=Обожжённое копьё
+entity.wayofodin.spear.name=Копьё
+death.attack.wayofodin_spear=%1$s проткнут копьём (%2$s)
