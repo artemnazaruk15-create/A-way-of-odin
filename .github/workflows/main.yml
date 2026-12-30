@@ -8,7 +8,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o a_way_of_odin_src.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
